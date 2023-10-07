@@ -23,7 +23,11 @@
     android:minSdkVersion="24"
     android:targetSdkVersion="30"/>
 
+  <uses-feature
+      android:name="android.hardware.telephony"
+      android:required="false" />
 
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
   <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
   <uses-permission android:name="android.permission.CALL_PHONE"/>
   <uses-permission android:name="android.permission.READ_CONTACTS"/>
@@ -113,6 +117,9 @@
   <!--for OPPO-->
   <uses-permission android:name="com.oppo.launcher.permission.READ_SETTINGS"/>
   <uses-permission android:name="com.oppo.launcher.permission.WRITE_SETTINGS"/>
+
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_PHONE_CALL"/>
 
   <application
     android:hardwareAccelerated="true"
