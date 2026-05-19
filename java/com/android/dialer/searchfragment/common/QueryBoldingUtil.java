@@ -1,5 +1,6 @@
 /*
  * Copyright (C) 2017 The Android Open Source Project
+ * Copyright (C) 2023-2026 The LineageOS Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -62,11 +63,11 @@ public class QueryBoldingUtil {
     }
 
     if (!QueryFilteringUtil.nameMatchesT9Query(query, name, context)) {
-      Pattern pattern = Pattern.compile("(^|\\s)" + Pattern.quote(query.toLowerCase()));
+      Pattern pattern = Pattern.compile("(^|\\s)(" + Pattern.quote(query.toLowerCase())+ ")");
       Matcher matcher = pattern.matcher(name.toLowerCase());
       if (matcher.find()) {
         // query matches the start of a name (i.e. "jo" -> "Jessica [Jo]nes")
-        return getBoldedString(name, matcher.start(), query.length());
+        return getBoldedString(name, matcher.start(2), query.length());
       } else {
         // query not found in name
         return name;
