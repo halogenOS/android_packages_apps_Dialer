@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Մուտքային աշխատանքային զանգ</string>
   <string name="notification_incoming_spam_call">Մուտքային զանգը հավանաբար սպամ է</string>
   <string name="notification_requesting_video_call">Մուտքային տեսազանգի հայցում</string>
-  <string name="notification_action_answer">Պատասխանել</string>
-  <string name="notification_action_end_call">Վայր դնել</string>
-  <string name="notification_action_answer_video">Տեսազանգ</string>
-  <string name="notification_action_accept">Ընդունել</string>
-  <string name="notification_action_dismiss">Մերժել</string>
   <string name="notification_action_speaker_on">Միացնել բարձրախոսը</string>
   <string name="notification_action_speaker_off">Անջատել բարձրախոսը</string>
   <string name="notification_external_call">Ընթացիկ զանգ այլ սարքում</string>

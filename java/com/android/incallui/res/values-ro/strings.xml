@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Apel de serviciu primit</string>
   <string name="notification_incoming_spam_call">Un apel primit posibil spam</string>
   <string name="notification_requesting_video_call">Solicitare de trecere la apel video</string>
-  <string name="notification_action_answer">Răspundeți</string>
-  <string name="notification_action_end_call">Încheiați apelul</string>
-  <string name="notification_action_answer_video">Videoclip</string>
-  <string name="notification_action_accept">Acceptați</string>
-  <string name="notification_action_dismiss">Respingeți</string>
   <string name="notification_action_speaker_on">Porniți difuzorul</string>
   <string name="notification_action_speaker_off">Opriți difuzorul</string>
   <string name="notification_external_call">Apel în curs pe alt dispozitiv</string>

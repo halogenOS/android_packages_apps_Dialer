@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Dohodni delovni klic</string>
   <string name="notification_incoming_spam_call">Domnevno neželeni dohodni klic</string>
   <string name="notification_requesting_video_call">Dohodna zahteva za video</string>
-  <string name="notification_action_answer">Odgovori</string>
-  <string name="notification_action_end_call">Prekinite klic</string>
-  <string name="notification_action_answer_video">Videoklic</string>
-  <string name="notification_action_accept">Sprejmi</string>
-  <string name="notification_action_dismiss">Zavrni</string>
   <string name="notification_action_speaker_on">Vklopi zvočnik</string>
   <string name="notification_action_speaker_off">Izklopi zvočnik</string>
   <string name="notification_external_call">Aktivni klic v drugi napravi</string>

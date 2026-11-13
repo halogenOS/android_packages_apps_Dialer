@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Ирж буй албаны дуудлага</string>
   <string name="notification_incoming_spam_call">Орж ирсэн сэжигтэй спам дуудлага</string>
   <string name="notification_requesting_video_call">Ирж буй видео хүсэлт</string>
-  <string name="notification_action_answer">Хариулах</string>
-  <string name="notification_action_end_call">Таслах</string>
-  <string name="notification_action_answer_video">Видео</string>
-  <string name="notification_action_accept">Зөвшөөрөх</string>
-  <string name="notification_action_dismiss">Татгалзах</string>
   <string name="notification_action_speaker_on">Чанга яригчийг асаах</string>
   <string name="notification_action_speaker_off">Чанга яригчийг унтраах</string>
   <string name="notification_external_call">Өөр төхөөрөмж дээр хийгдэж буй дуудлага</string>

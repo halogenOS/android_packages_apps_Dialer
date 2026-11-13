@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Chamada de trabalho recebida</string>
   <string name="notification_incoming_spam_call">Chamada recebida suspeita (spam)</string>
   <string name="notification_requesting_video_call">Recebendo solicitação de vídeo</string>
-  <string name="notification_action_answer">Atender</string>
-  <string name="notification_action_end_call">Desligar</string>
-  <string name="notification_action_answer_video">Vídeo</string>
-  <string name="notification_action_accept">Aceitar</string>
-  <string name="notification_action_dismiss">Recusar</string>
   <string name="notification_action_speaker_on">Ativar alto-falante</string>
   <string name="notification_action_speaker_off">Desativar alto-falante</string>
   <string name="notification_external_call">Chamada em andamento em outro dispositivo</string>

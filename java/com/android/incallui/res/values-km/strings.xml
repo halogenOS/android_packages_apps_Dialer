@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">កំពុងហៅចូលពីកន្លែងការងារ</string>
   <string name="notification_incoming_spam_call">ការ​ហៅ​បន្លំ​​ចូល​​​ដែល​សង្ស័យ</string>
   <string name="notification_requesting_video_call">សំណើ​ការ​ហៅ​ជា​វីដេអូ​ចូល</string>
-  <string name="notification_action_answer">ឆ្លើយតប</string>
-  <string name="notification_action_end_call">បញ្ចប់​ការ​សន្ទនា</string>
-  <string name="notification_action_answer_video">វីដេអូ</string>
-  <string name="notification_action_accept">ព្រម​ទទួល</string>
-  <string name="notification_action_dismiss">បដិសេធ</string>
   <string name="notification_action_speaker_on">បើកឧបករណ៍បំពងសំំឡេង</string>
   <string name="notification_action_speaker_off">បិទឧបករណ៍បំពងសំំឡេង</string>
   <string name="notification_external_call">ការ​ហៅ​កំពុង​ដំណើរការ​លើ​ឧបករណ៍​ផ្សេង</string>

@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">שיחת עבודה נכנסת</string>
   <string name="notification_incoming_spam_call">השיחה הנכנסת חשודה כספאם</string>
   <string name="notification_requesting_video_call">בקשת וידאו נכנסת</string>
-  <string name="notification_action_answer">ענה</string>
-  <string name="notification_action_end_call">נתק</string>
-  <string name="notification_action_answer_video">סרטון</string>
-  <string name="notification_action_accept">קבל</string>
-  <string name="notification_action_dismiss">דחה</string>
   <string name="notification_action_speaker_on">הפעלת הרמקול</string>
   <string name="notification_action_speaker_off">השבתת הרמקול</string>
   <string name="notification_external_call">באחד מהמכשירים האחרים מתבצעת שיחה</string>

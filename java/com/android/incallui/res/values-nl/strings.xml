@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Inkomende zakelijke oproep</string>
   <string name="notification_incoming_spam_call">Inkomende vermoedelijke spamoproep</string>
   <string name="notification_requesting_video_call">Binnenkomend videoverzoek</string>
-  <string name="notification_action_answer">Antwoord</string>
-  <string name="notification_action_end_call">Ophangen</string>
-  <string name="notification_action_answer_video">Video</string>
-  <string name="notification_action_accept">Accepteren</string>
-  <string name="notification_action_dismiss">Weigeren</string>
   <string name="notification_action_speaker_on">Luidspreker inschakelen</string>
   <string name="notification_action_speaker_off">Luidspreker uitschakelen</string>
   <string name="notification_external_call">Actief gesprek op een ander apparaat</string>

@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Уваходны выклік па працы</string>
   <string name="notification_incoming_spam_call">Уваходны выклiк ад абанента, якога падазраваюць у спаме</string>
   <string name="notification_requesting_video_call">Запыт уваходнага відэавыкліку</string>
-  <string name="notification_action_answer">Адказаць</string>
-  <string name="notification_action_end_call">Скончыць размову</string>
-  <string name="notification_action_answer_video">Відэа</string>
-  <string name="notification_action_accept">Прыняць</string>
-  <string name="notification_action_dismiss">Адхіліць</string>
   <string name="notification_action_speaker_on">Уключыць дынамік</string>
   <string name="notification_action_speaker_off">Выключыць дынамік</string>
   <string name="notification_external_call">Бягучы выклік на іншай прыладзе</string>

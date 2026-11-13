@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Входящо служебно обаждане</string>
   <string name="notification_incoming_spam_call">Входящо обаждане – възможен спам</string>
   <string name="notification_requesting_video_call">Входяща заявка за видеовръзка</string>
-  <string name="notification_action_answer">Отговор</string>
-  <string name="notification_action_end_call">Затваряне</string>
-  <string name="notification_action_answer_video">Видеообаждане</string>
-  <string name="notification_action_accept">Приемам</string>
-  <string name="notification_action_dismiss">Отхвърляне</string>
   <string name="notification_action_speaker_on">Включване на високоговорителя</string>
   <string name="notification_action_speaker_off">Изключване на високоговорителя</string>
   <string name="notification_external_call">Текущо обаждане на друго устройство</string>

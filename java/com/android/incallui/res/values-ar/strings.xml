@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">مكالمة عمل واردة</string>
   <string name="notification_incoming_spam_call">مكالمة واردة يشتبه في كونها غير مرغوب فيها</string>
   <string name="notification_requesting_video_call">طلب فيديو وارد</string>
-  <string name="notification_action_answer">رد</string>
-  <string name="notification_action_end_call">قطع الاتصال</string>
-  <string name="notification_action_answer_video">فيديو</string>
-  <string name="notification_action_accept">قبول</string>
-  <string name="notification_action_dismiss">رفض</string>
   <string name="notification_action_speaker_on">تشغيل مكبِّر الصوت</string>
   <string name="notification_action_speaker_off">إيقاف مكبِّر الصوت</string>
   <string name="notification_external_call">مكالمة جارية على جهاز آخر</string>

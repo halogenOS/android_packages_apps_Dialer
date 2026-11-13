@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">आगमन कार्यको कल</string>
   <string name="notification_incoming_spam_call">शंकास्पद आगमन स्प्याम कल</string>
   <string name="notification_requesting_video_call">आगमन भिडियो अनुरोध</string>
-  <string name="notification_action_answer">उत्तर</string>
-  <string name="notification_action_end_call">छुटाउनुहोस्</string>
-  <string name="notification_action_answer_video">भिडियो</string>
-  <string name="notification_action_accept">स्वीकार्नुहोस्</string>
-  <string name="notification_action_dismiss">अस्वीकार गर्नुहोस्</string>
   <string name="notification_action_speaker_on">स्पिकर सक्रिय गर्नुहोस्</string>
   <string name="notification_action_speaker_off">स्पिकर निष्क्रिय पार्नुहोस्</string>
   <string name="notification_external_call">अर्को यन्त्रमा चलिरहेको कल</string>

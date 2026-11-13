@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">کام سے متعلق آنے والی کال</string>
   <string name="notification_incoming_spam_call">آنے والی مشتبہ سپام کال</string>
   <string name="notification_requesting_video_call">اِن کمنگ ویڈیو درخواست</string>
-  <string name="notification_action_answer">جواب دیں</string>
-  <string name="notification_action_end_call">کال منقطع کریں</string>
-  <string name="notification_action_answer_video">ویڈیو</string>
-  <string name="notification_action_accept">قبول کریں</string>
-  <string name="notification_action_dismiss">مسترد کریں</string>
   <string name="notification_action_speaker_on">اسپیکر آن کریں</string>
   <string name="notification_action_speaker_off">اسپیکر آف کریں</string>
   <string name="notification_external_call">ایک اور آلے پر جاری کال</string>

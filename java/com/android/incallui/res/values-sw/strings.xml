@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Simu ya kazi inayoingia</string>
   <string name="notification_incoming_spam_call">Simu inayoingia inashukiwa kuwa taka</string>
   <string name="notification_requesting_video_call">Ombi  linaloingia la video</string>
-  <string name="notification_action_answer">Jibu</string>
-  <string name="notification_action_end_call">Kata simu</string>
-  <string name="notification_action_answer_video">Video</string>
-  <string name="notification_action_accept">Kubali</string>
-  <string name="notification_action_dismiss">Kataa</string>
   <string name="notification_action_speaker_on">Washa spika</string>
   <string name="notification_action_speaker_off">Zima spika</string>
   <string name="notification_external_call">Una Hangout inayoendelea kwenye kifaa kingine</string>

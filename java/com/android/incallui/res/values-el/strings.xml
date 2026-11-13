@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Εισερχόμενη κλήση εργασίας</string>
   <string name="notification_incoming_spam_call">Πιθανώς ανεπιθύμητη εισερχόμενη κλήση</string>
   <string name="notification_requesting_video_call">Αίτημα εισερχόμενου βίντεο</string>
-  <string name="notification_action_answer">Απάντηση</string>
-  <string name="notification_action_end_call">Τερματισμός κλήσης</string>
-  <string name="notification_action_answer_video">Βίντεο</string>
-  <string name="notification_action_accept">Αποδοχή</string>
-  <string name="notification_action_dismiss">Απόρριψη</string>
   <string name="notification_action_speaker_on">Ενεργοποίηση ηχείου</string>
   <string name="notification_action_speaker_off">Απενεργοποίηση ηχείου</string>
   <string name="notification_external_call">Κλήση σε εξέλιξη σε άλλη συσκευή</string>

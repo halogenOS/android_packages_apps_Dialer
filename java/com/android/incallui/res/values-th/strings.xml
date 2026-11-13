@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">มีสายเรียกเข้าจากที่ทำงาน</string>
   <string name="notification_incoming_spam_call">สายเรียกเข้าที่สงสัยว่าเป็นสแปม</string>
   <string name="notification_requesting_video_call">คำขอโทรเข้าเป็นวิดีโอ</string>
-  <string name="notification_action_answer">รับสาย</string>
-  <string name="notification_action_end_call">วางสาย</string>
-  <string name="notification_action_answer_video">วิดีโอ</string>
-  <string name="notification_action_accept">ยอมรับ</string>
-  <string name="notification_action_dismiss">ปฏิเสธ</string>
   <string name="notification_action_speaker_on">เปิดลำโพง</string>
   <string name="notification_action_speaker_off">ปิดลำโพง</string>
   <string name="notification_external_call">กำลังใช้สายบนอุปกรณ์อื่น</string>

@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Indgående opkald i forbindelse med arbejde</string>
   <string name="notification_incoming_spam_call">Indgående formodet spamopkald</string>
   <string name="notification_requesting_video_call">Indgående videoanmodning</string>
-  <string name="notification_action_answer">Svar</string>
-  <string name="notification_action_end_call">Læg på</string>
-  <string name="notification_action_answer_video">Video</string>
-  <string name="notification_action_accept">Besvar</string>
-  <string name="notification_action_dismiss">Afvis</string>
   <string name="notification_action_speaker_on">Slå højttaler til</string>
   <string name="notification_action_speaker_off">Slå højttaler fra</string>
   <string name="notification_external_call">Igangværende opkald på en anden enhed</string>

@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">工作來電</string>
   <string name="notification_incoming_spam_call">疑似收到垃圾來電</string>
   <string name="notification_requesting_video_call">收到視像要求</string>
-  <string name="notification_action_answer">接聽</string>
-  <string name="notification_action_end_call">掛斷</string>
-  <string name="notification_action_answer_video">影片</string>
-  <string name="notification_action_accept">接受</string>
-  <string name="notification_action_dismiss">拒絕</string>
   <string name="notification_action_speaker_on">開啟揚聲器</string>
   <string name="notification_action_speaker_off">關閉揚聲器</string>
   <string name="notification_external_call">其他裝置上有正在進行的通話</string>

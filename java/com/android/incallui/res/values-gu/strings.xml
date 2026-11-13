@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">ઇનકમિંગ કાર્ય કૉલ</string>
   <string name="notification_incoming_spam_call">ઇનકમિંગ શંકાસ્પદ સ્પામ કૉલ</string>
   <string name="notification_requesting_video_call">આવનાર વિડિઓ વિનંતી</string>
-  <string name="notification_action_answer">જવાબ</string>
-  <string name="notification_action_end_call">સમાપ્ત કરો</string>
-  <string name="notification_action_answer_video">વિડિઓ</string>
-  <string name="notification_action_accept">સ્વીકારો</string>
-  <string name="notification_action_dismiss">નકારો</string>
   <string name="notification_action_speaker_on">સ્પીકર ચાલુ કરો</string>
   <string name="notification_action_speaker_off">સ્પીકર બંધ કરો</string>
   <string name="notification_external_call">અન્ય ઉપકરણ પર ચાલી રહેલ કૉલ</string>

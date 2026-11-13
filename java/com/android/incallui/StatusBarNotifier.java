@@ -34,6 +34,7 @@ import static com.android.incallui.NotificationBroadcastReceiver.ACTION_TURN_ON_
 import android.Manifest;
 import android.app.Notification;
 import android.app.PendingIntent;
+import android.app.Person;
 import android.app.admin.DevicePolicyManager;
 import android.content.Context;
 import android.content.Intent;
@@ -44,14 +45,10 @@ import android.graphics.drawable.Drawable;
 import android.graphics.drawable.Icon;
 import android.media.AudioAttributes;
 import android.net.Uri;
-import android.os.Build.VERSION;
-import android.os.Build.VERSION_CODES;
 import android.os.Trace;
-import android.support.annotation.ColorRes;
 import android.support.annotation.NonNull;
 import android.support.annotation.Nullable;
 import android.support.annotation.RequiresPermission;
-import android.support.annotation.StringRes;
 import android.support.annotation.VisibleForTesting;
 import android.support.v4.os.BuildCompat;
 import android.telecom.Call.Details;
@@ -397,12 +394,17 @@ public class StatusBarNotifier
     builder.setLargeIcon(largeIcon);
     builder.setColor(InCallPresenter.getInstance().getThemeColorManager().getPrimaryColor());
 
+    Person caller = createCaller(contentTitle);
     if (isVideoUpgradeRequest) {
       builder.setUsesChronometer(false);
-      addDismissUpgradeRequestAction(builder);
-      addAcceptUpgradeRequestAction(builder);
+      setIncomingCallStyle(
+          builder,
+          caller,
+          ACTION_DECLINE_VIDEO_UPGRADE_REQUEST,
+          ACTION_ACCEPT_VIDEO_UPGRADE_REQUEST,
+          true /* isVideo */);
     } else {
-      createIncomingCallNotification(call, callState, callAudioState, builder);
+      createIncomingCallNotification(call, callState, callAudioState, builder, caller);
     }
 
     addPersonReference(builder, contactInfo, call);
@@ -441,24 +443,59 @@ public class StatusBarNotifier
   }
 
   private void createIncomingCallNotification(
-      DialerCall call, int state, CallAudioState callAudioState, Notification.Builder builder) {
+      DialerCall call,
+      int state,
+      CallAudioState callAudioState,
+      Notification.Builder builder,
+      Person caller) {
     setNotificationWhen(call, state, builder);
 
     // Add hang up option for any active calls (active | onhold), outgoing calls (dialing).
     if (state == DialerCallState.ACTIVE
         || state == DialerCallState.ONHOLD
         || DialerCallState.isDialing(state)) {
-      addHangupAction(builder);
+      builder.setStyle(
+          Notification.CallStyle.forOngoingCall(
+              caller, createNotificationPendingIntent(context, ACTION_HANG_UP_ONGOING_CALL)));
       addSpeakerAction(builder, callAudioState);
     } else if (state == DialerCallState.INCOMING || state == DialerCallState.CALL_WAITING) {
-      addDismissAction(builder);
-      if (call.isVideoCall()) {
-        addVideoCallAction(builder);
-      } else {
-        addAnswerAction(builder);
+      boolean isVideoCall = call.isVideoCall();
+      setIncomingCallStyle(
+          builder,
+          caller,
+          ACTION_DECLINE_INCOMING_CALL,
+          isVideoCall ? ACTION_ANSWER_VIDEO_INCOMING_CALL : ACTION_ANSWER_VOICE_INCOMING_CALL,
+          isVideoCall);
+      if (!isVideoCall) {
         addSpeakeasyAnswerAction(builder, call);
       }
     }
+  }
+
+  /** Sets the style of a call to answer, with buttons that send the given actions. */
+  private void setIncomingCallStyle(
+      Notification.Builder builder,
+      Person caller,
+      String declineAction,
+      String answerAction,
+      boolean isVideo) {
+    builder.setStyle(
+        Notification.CallStyle.forIncomingCall(
+                caller,
+                createNotificationPendingIntent(context, declineAction),
+                createNotificationPendingIntent(context, answerAction))
+            .setIsVideo(isVideo));
+  }
+
+  /**
+   * The caller shown by {@link Notification.CallStyle}, which requires a name. A call without a
+   * name or number uses the same fallback text as {@link ContactInfoCache}. The picture of the
+   * caller is the large icon of the notification.
+   */
+  private Person createCaller(@Nullable String contentTitle) {
+    String name =
+        TextUtils.isEmpty(contentTitle) ? context.getString(R.string.unknown) : contentTitle;
+    return new Person.Builder().setName(name).build();
   }
 
   /**
@@ -467,11 +504,14 @@ public class StatusBarNotifier
    * at which the notification was created.
    */
   private void setNotificationWhen(DialerCall call, int state, Notification.Builder builder) {
-    if (state == DialerCallState.ACTIVE) {
-      builder.setUsesChronometer(true);
+    builder.setUsesChronometer(state == DialerCallState.ACTIVE);
+    if (state == DialerCallState.ACTIVE || state == DialerCallState.ONHOLD) {
       builder.setWhen(call.getConnectTimeMillis());
-    } else {
-      builder.setUsesChronometer(false);
+    } else if (DialerCallState.isDialing(state)) {
+      // The call chip in the status bar counts the call time from the time of the notification,
+      // and shows only its icon for a time of 0
+      builder.setWhen(0);
+      builder.setShowWhen(false);
     }
   }
 
@@ -872,33 +912,6 @@ public class StatusBarNotifier
     return call;
   }
 
-  private Spannable getActionText(@StringRes int stringRes, @ColorRes int colorRes) {
-    Spannable spannable = new SpannableString(context.getText(stringRes));
-    if (VERSION.SDK_INT >= VERSION_CODES.N_MR1) {
-      // This will only work for cases where the Notification.Builder has a fullscreen intent set
-      // Notification.Builder that does not have a full screen intent will take the color of the
-      // app and the following leads to a no-op.
-      spannable.setSpan(
-          new ForegroundColorSpan(context.getColor(colorRes)), 0, spannable.length(), 0);
-    }
-    return spannable;
-  }
-
-  private void addAnswerAction(Notification.Builder builder) {
-    LogUtil.d(
-        "StatusBarNotifier.addAnswerAction",
-        "will show \"answer\" action in the incoming call Notification");
-    PendingIntent answerVoicePendingIntent =
-        createNotificationPendingIntent(context, ACTION_ANSWER_VOICE_INCOMING_CALL);
-    builder.addAction(
-        new Notification.Action.Builder(
-                Icon.createWithResource(context, R.drawable.quantum_ic_call_white_24),
-                getActionText(
-                    R.string.notification_action_answer, R.color.notification_action_accept),
-                answerVoicePendingIntent)
-            .build());
-  }
-
   private void addSpeakeasyAnswerAction(Notification.Builder builder, DialerCall call) {
     if (!call.isSpeakEasyEligible()) {
       return;
@@ -941,35 +954,6 @@ public class StatusBarNotifier
             .build());
   }
 
-  private void addDismissAction(Notification.Builder builder) {
-    LogUtil.d(
-        "StatusBarNotifier.addDismissAction",
-        "will show \"decline\" action in the incoming call Notification");
-    PendingIntent declinePendingIntent =
-        createNotificationPendingIntent(context, ACTION_DECLINE_INCOMING_CALL);
-    builder.addAction(
-        new Notification.Action.Builder(
-                Icon.createWithResource(context, R.drawable.quantum_ic_close_white_24),
-                getActionText(
-                    R.string.notification_action_dismiss, R.color.notification_action_dismiss),
-                declinePendingIntent)
-            .build());
-  }
-
-  private void addHangupAction(Notification.Builder builder) {
-    LogUtil.d(
-        "StatusBarNotifier.addHangupAction",
-        "will show \"hang-up\" action in the ongoing active call Notification");
-    PendingIntent hangupPendingIntent =
-        createNotificationPendingIntent(context, ACTION_HANG_UP_ONGOING_CALL);
-    builder.addAction(
-        new Notification.Action.Builder(
-                Icon.createWithResource(context, R.drawable.quantum_ic_call_end_white_24),
-                context.getText(R.string.notification_action_end_call),
-                hangupPendingIntent)
-            .build());
-  }
-
   private void addSpeakerAction(Notification.Builder builder, CallAudioState callAudioState) {
     if ((callAudioState.getSupportedRouteMask() & CallAudioState.ROUTE_BLUETOOTH)
         == CallAudioState.ROUTE_BLUETOOTH) {
@@ -1008,52 +992,6 @@ public class StatusBarNotifier
                 Icon.createWithResource(context, R.drawable.quantum_ic_phone_in_talk_vd_theme_24),
                 context.getText(R.string.notification_action_speaker_off),
                 speakerOffPendingIntent)
-            .build());
-  }
-
-  private void addVideoCallAction(Notification.Builder builder) {
-    LogUtil.i(
-        "StatusBarNotifier.addVideoCallAction",
-        "will show \"video\" action in the incoming call Notification");
-    PendingIntent answerVideoPendingIntent =
-        createNotificationPendingIntent(context, ACTION_ANSWER_VIDEO_INCOMING_CALL);
-    builder.addAction(
-        new Notification.Action.Builder(
-                Icon.createWithResource(context, R.drawable.quantum_ic_videocam_vd_white_24),
-                getActionText(
-                    R.string.notification_action_answer_video,
-                    R.color.notification_action_answer_video),
-                answerVideoPendingIntent)
-            .build());
-  }
-
-  private void addAcceptUpgradeRequestAction(Notification.Builder builder) {
-    LogUtil.i(
-        "StatusBarNotifier.addAcceptUpgradeRequestAction",
-        "will show \"accept upgrade\" action in the incoming call Notification");
-    PendingIntent acceptVideoPendingIntent =
-        createNotificationPendingIntent(context, ACTION_ACCEPT_VIDEO_UPGRADE_REQUEST);
-    builder.addAction(
-        new Notification.Action.Builder(
-                Icon.createWithResource(context, R.drawable.quantum_ic_videocam_vd_white_24),
-                getActionText(
-                    R.string.notification_action_accept, R.color.notification_action_accept),
-                acceptVideoPendingIntent)
-            .build());
-  }
-
-  private void addDismissUpgradeRequestAction(Notification.Builder builder) {
-    LogUtil.i(
-        "StatusBarNotifier.addDismissUpgradeRequestAction",
-        "will show \"dismiss upgrade\" action in the incoming call Notification");
-    PendingIntent declineVideoPendingIntent =
-        createNotificationPendingIntent(context, ACTION_DECLINE_VIDEO_UPGRADE_REQUEST);
-    builder.addAction(
-        new Notification.Action.Builder(
-                Icon.createWithResource(context, R.drawable.quantum_ic_videocam_vd_white_24),
-                getActionText(
-                    R.string.notification_action_dismiss, R.color.notification_action_dismiss),
-                declineVideoPendingIntent)
             .build());
   }
 

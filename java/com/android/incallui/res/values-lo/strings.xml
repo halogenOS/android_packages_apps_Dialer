@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">ສາຍໂທເຂົ້າຈາກບ່ອນເຮັດວຽກ</string>
   <string name="notification_incoming_spam_call">ມີການໂທທີ່ຄາດວ່າເປັນສະແປມໂທເຂົ້າມາ</string>
   <string name="notification_requesting_video_call">​ຄຳ​ຮ້ອງ​ຂໍ​ວິ​ດີ​ໂອ​ເຂົ້າ​ມາ</string>
-  <string name="notification_action_answer">ຄໍາ​ຕອບ</string>
-  <string name="notification_action_end_call">ວາງສາຍ</string>
-  <string name="notification_action_answer_video">ວິດີໂອ</string>
-  <string name="notification_action_accept">ຍອມຮັບ</string>
-  <string name="notification_action_dismiss">ປະຕິເສດ</string>
   <string name="notification_action_speaker_on">ເປີດ​ລຳໂພງ</string>
   <string name="notification_action_speaker_off">ປິດ​ລຳໂພງ</string>
   <string name="notification_external_call">ສາຍທີ່ກຳລັງໂທອອກໃນອຸປະກອນອື່ນ</string>

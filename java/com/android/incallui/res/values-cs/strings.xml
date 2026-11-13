@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Příchozí pracovní hovor</string>
   <string name="notification_incoming_spam_call">U příchozího hovoru máme podezření, že se jedná o spam</string>
   <string name="notification_requesting_video_call">Příchozí žádost o videohovor</string>
-  <string name="notification_action_answer">Přijmout</string>
-  <string name="notification_action_end_call">Zavěsit</string>
-  <string name="notification_action_answer_video">Video</string>
-  <string name="notification_action_accept">Přijmout</string>
-  <string name="notification_action_dismiss">Odmítnout</string>
   <string name="notification_action_speaker_on">Zapnout reproduktor</string>
   <string name="notification_action_speaker_off">Vypnout reproduktor</string>
   <string name="notification_external_call">Probíhá hovor na jiném zařízení</string>

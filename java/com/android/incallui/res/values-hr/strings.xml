@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Dolazni poslovni poziv</string>
   <string name="notification_incoming_spam_call">Mogući neželjeni dolazni poziv</string>
   <string name="notification_requesting_video_call">Dolazni zahtjev za videopoziv</string>
-  <string name="notification_action_answer">Odgovori</string>
-  <string name="notification_action_end_call">Prekini vezu</string>
-  <string name="notification_action_answer_video">Videozapis</string>
-  <string name="notification_action_accept">Prihvaćam</string>
-  <string name="notification_action_dismiss">Odbijanje</string>
   <string name="notification_action_speaker_on">Uključivanje zvučnika</string>
   <string name="notification_action_speaker_off">Isključivanje zvučnika</string>
   <string name="notification_external_call">Poziv u tijeku na drugom uređaju</string>

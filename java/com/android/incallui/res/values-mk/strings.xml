@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Дојдовен работен повик</string>
   <string name="notification_incoming_spam_call">Дојдовниот повик може да е спам</string>
   <string name="notification_requesting_video_call">Дојдовно побарување за видео</string>
-  <string name="notification_action_answer">Одговори</string>
-  <string name="notification_action_end_call">Спушти</string>
-  <string name="notification_action_answer_video">Видео</string>
-  <string name="notification_action_accept">Прифати</string>
-  <string name="notification_action_dismiss">Одбиј</string>
   <string name="notification_action_speaker_on">Вклучете го звучникот</string>
   <string name="notification_action_speaker_off">Исклучете го звучникот</string>
   <string name="notification_external_call">Повик во тек на друг уред</string>

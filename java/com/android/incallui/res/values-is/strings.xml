@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Vinnusímtal berst</string>
   <string name="notification_incoming_spam_call">Símtal sem berst er hugsanlega úr ruslnúmeri</string>
   <string name="notification_requesting_video_call">Myndbeiðni berst</string>
-  <string name="notification_action_answer">Svara</string>
-  <string name="notification_action_end_call">Leggja á</string>
-  <string name="notification_action_answer_video">Myndskeið</string>
-  <string name="notification_action_accept">Samþykkja</string>
-  <string name="notification_action_dismiss">Hafna</string>
   <string name="notification_action_speaker_on">Kveikja á hátalara</string>
   <string name="notification_action_speaker_off">Slökkva á hátalara</string>
   <string name="notification_external_call">Símtal í gangi í öðru tæki</string>

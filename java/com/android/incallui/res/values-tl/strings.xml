@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Papasok na tawag sa trabaho</string>
   <string name="notification_incoming_spam_call">Papasok na pinaghihinalaang spam na tawag</string>
   <string name="notification_requesting_video_call">Papasok na kahilingan ng video</string>
-  <string name="notification_action_answer">Sagutin</string>
-  <string name="notification_action_end_call">Ibaba</string>
-  <string name="notification_action_answer_video">Video</string>
-  <string name="notification_action_accept">Tanggapin</string>
-  <string name="notification_action_dismiss">Tanggihan</string>
   <string name="notification_action_speaker_on">I-on ang speaker</string>
   <string name="notification_action_speaker_off">I-off ang speaker</string>
   <string name="notification_external_call">Kasalukuyang tawag sa isa pang device</string>

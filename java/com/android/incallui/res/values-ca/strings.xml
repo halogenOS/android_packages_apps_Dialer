@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Trucada de feina entrant</string>
   <string name="notification_incoming_spam_call">Presumpta trucada brossa entrant</string>
   <string name="notification_requesting_video_call">Sol·licitud de vídeo entrant</string>
-  <string name="notification_action_answer">Respon</string>
-  <string name="notification_action_end_call">Penja</string>
-  <string name="notification_action_answer_video">Vídeo</string>
-  <string name="notification_action_accept">Accepta</string>
-  <string name="notification_action_dismiss">Rebutja</string>
   <string name="notification_action_speaker_on">Activa l\'altaveu</string>
   <string name="notification_action_speaker_off">Desactiva l\'altaveu</string>
   <string name="notification_external_call">Trucada en curs en un altre dispositiu</string>

@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">შემომავალი ზარი (სამსახური)</string>
   <string name="notification_incoming_spam_call">შემომავალი ზარი - სავარაუდოდ სპამი</string>
   <string name="notification_requesting_video_call">შემომავალი ვიდეოს მოთხოვნა</string>
-  <string name="notification_action_answer">პასუხი</string>
-  <string name="notification_action_end_call">გათიშვა</string>
-  <string name="notification_action_answer_video">ვიდეო</string>
-  <string name="notification_action_accept">მიღება</string>
-  <string name="notification_action_dismiss">უარყოფა</string>
   <string name="notification_action_speaker_on">სპიკერის ჩართვა</string>
   <string name="notification_action_speaker_off">სპიკერის გამორთვა</string>
   <string name="notification_external_call">სხვა მოწყობილობაზე მიმდინარე ზარი</string>

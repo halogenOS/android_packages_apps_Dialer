@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">수신 업무 전화</string>
   <string name="notification_incoming_spam_call">의심스러운 스팸 발신자로부터 온 전화</string>
   <string name="notification_requesting_video_call">수신 동영상 요청</string>
-  <string name="notification_action_answer">통화</string>
-  <string name="notification_action_end_call">전화 끊기</string>
-  <string name="notification_action_answer_video">동영상</string>
-  <string name="notification_action_accept">수락</string>
-  <string name="notification_action_dismiss">거부</string>
   <string name="notification_action_speaker_on">스피커 켜기</string>
   <string name="notification_action_speaker_off">스피커 끄기</string>
   <string name="notification_external_call">다른 기기에서 진행 중인 통화</string>

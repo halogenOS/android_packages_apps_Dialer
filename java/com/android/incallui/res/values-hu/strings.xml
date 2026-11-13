@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Bejövő munkahelyi hívás</string>
   <string name="notification_incoming_spam_call">Bejövő gyanús spamhívás</string>
   <string name="notification_requesting_video_call">Bejövő videokérés</string>
-  <string name="notification_action_answer">Fogadás</string>
-  <string name="notification_action_end_call">Hívás befejezése</string>
-  <string name="notification_action_answer_video">Videó</string>
-  <string name="notification_action_accept">Elfogadás</string>
-  <string name="notification_action_dismiss">Elutasítás</string>
   <string name="notification_action_speaker_on">Hangszóró bekapcsolása</string>
   <string name="notification_action_speaker_off">Hangszóró kikapcsolása</string>
   <string name="notification_external_call">Folyamatban lévő hívás egy másik eszközön</string>

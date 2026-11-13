@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Sissetulev töökõne</string>
   <string name="notification_incoming_spam_call">Arvatav sissetulev rämpskõne</string>
   <string name="notification_requesting_video_call">Sissetulev videotaotlus</string>
-  <string name="notification_action_answer">Vastamine</string>
-  <string name="notification_action_end_call">Lõpeta kõne</string>
-  <string name="notification_action_answer_video">Video</string>
-  <string name="notification_action_accept">Nõustu</string>
-  <string name="notification_action_dismiss">Keeldu</string>
   <string name="notification_action_speaker_on">Kõlari sisselülitamine</string>
   <string name="notification_action_speaker_off">Kõlari väljalülitamine</string>
   <string name="notification_external_call">Pooleliolev kõne teise seadmes</string>

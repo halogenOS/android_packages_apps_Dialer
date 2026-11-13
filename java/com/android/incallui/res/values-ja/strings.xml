@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">仕事の通話が着信中</string>
   <string name="notification_incoming_spam_call">迷惑電話の疑いがある通話を着信しています</string>
   <string name="notification_requesting_video_call">ビデオハングアウトリクエスト着信</string>
-  <string name="notification_action_answer">電話に出る</string>
-  <string name="notification_action_end_call">通話終了</string>
-  <string name="notification_action_answer_video">ビデオ</string>
-  <string name="notification_action_accept">同意する</string>
-  <string name="notification_action_dismiss">拒否</string>
   <string name="notification_action_speaker_on">スピーカーを ON にする</string>
   <string name="notification_action_speaker_off">スピーカーを OFF にする</string>
   <string name="notification_external_call">別の端末で通話中</string>

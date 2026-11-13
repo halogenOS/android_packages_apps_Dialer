@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Saapuva työpuhelu</string>
   <string name="notification_incoming_spam_call">Tämä puhelu saattaa olla häirikköpuhelu.</string>
   <string name="notification_requesting_video_call">Saapuva videopyyntö</string>
-  <string name="notification_action_answer">Vastaa</string>
-  <string name="notification_action_end_call">Katkaise puhelu</string>
-  <string name="notification_action_answer_video">Video</string>
-  <string name="notification_action_accept">Hyväksy</string>
-  <string name="notification_action_dismiss">Hylkää</string>
   <string name="notification_action_speaker_on">Ota kaiutin käyttöön</string>
   <string name="notification_action_speaker_off">Poista kaiutin käytöstä</string>
   <string name="notification_external_call">Puhelu on kesken toisella laitteella.</string>

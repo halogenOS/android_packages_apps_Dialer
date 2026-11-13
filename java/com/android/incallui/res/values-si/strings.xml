@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">පැමිණෙන කාර්යාල ඇමතුම</string>
   <string name="notification_incoming_spam_call">එන සැකසහිත අයාචිත තැපැල් ඇමතුම</string>
   <string name="notification_requesting_video_call">පැමිණෙන වීඩියෝ ඉල්ලීම</string>
-  <string name="notification_action_answer">පිළිතුරු දෙන්න</string>
-  <string name="notification_action_end_call">විසන්ධි කරන්න</string>
-  <string name="notification_action_answer_video">වීඩියෝව</string>
-  <string name="notification_action_accept">පිළිගන්න</string>
-  <string name="notification_action_dismiss">ප්‍රතික්ෂේප කිරීම</string>
   <string name="notification_action_speaker_on">ස්පීකරය ක්‍රියාත්මක කරන්න</string>
   <string name="notification_action_speaker_off">ස්පීකරය ක්‍රියාවිරහිත කරන්න</string>
   <string name="notification_external_call">වෙනත් උපාංගයක සිදු වන ඇමතුම</string>

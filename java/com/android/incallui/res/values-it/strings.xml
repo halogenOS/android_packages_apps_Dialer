@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Chiamata di lavoro in arrivo</string>
   <string name="notification_incoming_spam_call">Chiamata di presunto spam in arrivo</string>
   <string name="notification_requesting_video_call">Richiesta video in arrivo</string>
-  <string name="notification_action_answer">Rispondi</string>
-  <string name="notification_action_end_call">Riaggancia</string>
-  <string name="notification_action_answer_video">Video</string>
-  <string name="notification_action_accept">Accetta</string>
-  <string name="notification_action_dismiss">Rifiuta</string>
   <string name="notification_action_speaker_on">Attiva l\'altoparlante</string>
   <string name="notification_action_speaker_off">Disattiva l\'altoparlante</string>
   <string name="notification_external_call">Chiamata in corso su un altro dispositivo</string>

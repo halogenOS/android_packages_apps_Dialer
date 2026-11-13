@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Ikholi engenayo yomsebenzi</string>
   <string name="notification_incoming_spam_call">Ikholi engenayo osolisayo kagaxekile</string>
   <string name="notification_requesting_video_call">Isicelo sevidiyo engenayo</string>
-  <string name="notification_action_answer">Phendula</string>
-  <string name="notification_action_end_call">Vala ikholi</string>
-  <string name="notification_action_answer_video">Ividiyo</string>
-  <string name="notification_action_accept">Yamukela</string>
-  <string name="notification_action_dismiss">Yenqaba</string>
   <string name="notification_action_speaker_on">Vula isipikha</string>
   <string name="notification_action_speaker_off">Vala isipikha</string>
   <string name="notification_external_call">Ikholi eqhubekayo kwenye idivayisi</string>

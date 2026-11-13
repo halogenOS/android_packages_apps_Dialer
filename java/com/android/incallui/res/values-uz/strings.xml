@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Kiruvchi ishchi qo‘ng‘irog‘i</string>
   <string name="notification_incoming_spam_call">Kiruvchi chaqiruv: shubhali spam</string>
   <string name="notification_requesting_video_call">Kiruvchi video so\'rovi</string>
-  <string name="notification_action_answer">Javob</string>
-  <string name="notification_action_end_call">Suhbatni tugatish</string>
-  <string name="notification_action_answer_video">Video</string>
-  <string name="notification_action_accept">Roziman</string>
-  <string name="notification_action_dismiss">Rad etish</string>
   <string name="notification_action_speaker_on">Karnayni yoqish</string>
   <string name="notification_action_speaker_off">Karnayni o‘chirib qo‘yish</string>
   <string name="notification_external_call">Boshqa qurilmada hozir qo‘ng‘iroq amalga oshirilmoqda.</string>

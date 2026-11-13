@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Daxil olan iş çağrısı</string>
   <string name="notification_incoming_spam_call">Şübhəli spam zəngi</string>
   <string name="notification_requesting_video_call">Gələn video çağrı</string>
-  <string name="notification_action_answer">Cavab</string>
-  <string name="notification_action_end_call">Dəstəyi qoyun</string>
-  <string name="notification_action_answer_video">Videolar</string>
-  <string name="notification_action_accept">Qəbul edin</string>
-  <string name="notification_action_dismiss">İmtina edin</string>
   <string name="notification_action_speaker_on">Spikeri aktiv edin</string>
   <string name="notification_action_speaker_off">Spikeri deaktiv edin</string>
   <string name="notification_external_call">Digər cihazda davam etməkdə olan zəng</string>

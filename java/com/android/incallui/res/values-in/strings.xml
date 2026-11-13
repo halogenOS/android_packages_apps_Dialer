@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Panggilan telepon kerja yang masuk</string>
   <string name="notification_incoming_spam_call">Panggilan masuk yang diduga spam</string>
   <string name="notification_requesting_video_call">Permintaan video masuk</string>
-  <string name="notification_action_answer">Jawab</string>
-  <string name="notification_action_end_call">Akhiri</string>
-  <string name="notification_action_answer_video">Video</string>
-  <string name="notification_action_accept">Terima</string>
-  <string name="notification_action_dismiss">Tolak</string>
   <string name="notification_action_speaker_on">Turn on  speaker</string>
   <string name="notification_action_speaker_off">Nonaktifkan speaker</string>
   <string name="notification_external_call">Panggilan yang berlangsung di perangkat lain</string>

@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Входящий звонок (работа)</string>
   <string name="notification_incoming_spam_call">Входящий вызов: подозрение на спам</string>
   <string name="notification_requesting_video_call">Входящий видеовызов</string>
-  <string name="notification_action_answer">Ответить</string>
-  <string name="notification_action_end_call">Завершить разговор</string>
-  <string name="notification_action_answer_video">Видео</string>
-  <string name="notification_action_accept">Принять</string>
-  <string name="notification_action_dismiss">Отклонить</string>
   <string name="notification_action_speaker_on">Включить динамик</string>
   <string name="notification_action_speaker_off">Выключить динамик</string>
   <string name="notification_external_call">Вы участвуете в разговоре на другом устройстве</string>

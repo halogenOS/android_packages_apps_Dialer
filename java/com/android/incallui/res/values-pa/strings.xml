@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">ਕੰਮ ਸਬੰਧਿਤ ਆ ਰਹੀ ਕਾਲ</string>
   <string name="notification_incoming_spam_call">ਸ਼ੱਕੀ ਸਪੈਮ ਕਾਲ ਆ ਰਹੀ ਹੈ</string>
   <string name="notification_requesting_video_call">ਇਨਕਮਿੰਗ ਵੀਡੀਓ ਬੇਨਤੀ</string>
-  <string name="notification_action_answer">ਜਵਾਬ ਦਿਓ</string>
-  <string name="notification_action_end_call">ਹੈਂਗ ਅਪ ਕਰੋ</string>
-  <string name="notification_action_answer_video">ਵੀਡੀਓ</string>
-  <string name="notification_action_accept">ਸਵੀਕਾਰ ਕਰੋ</string>
-  <string name="notification_action_dismiss">ਅਸਵੀਕਾਰ ਕਰੋ</string>
   <string name="notification_action_speaker_on">ਸਪੀਕਰ ਚਾਲੂ ਕਰੋ</string>
   <string name="notification_action_speaker_off">ਸਪੀਕਰ ਬੰਦ ਕਰੋ</string>
   <string name="notification_external_call">ਕਿਸੇ ਹੋਰ ਡੀਵਾਈਸ \'ਤੇ ਜਾਰੀ ਕਾਲ</string>

@@ -36,11 +36,6 @@
   <string name="notification_incoming_work_call">Laneko dei bat jaso da</string>
   <string name="notification_incoming_spam_call">Ustezko spam-deia jaso duzu</string>
   <string name="notification_requesting_video_call">Sarrerako bideo-eskaera</string>
-  <string name="notification_action_answer">Erantzun</string>
-  <string name="notification_action_end_call">Amaitu deia</string>
-  <string name="notification_action_answer_video">Bideoa</string>
-  <string name="notification_action_accept">Onartu</string>
-  <string name="notification_action_dismiss">Baztertu</string>
   <string name="notification_action_speaker_on">Aktibatu bozgorailua</string>
   <string name="notification_action_speaker_off">Desaktibatu bozgorailua</string>
   <string name="notification_external_call">Dei bat abian da beste gailu batean</string>
